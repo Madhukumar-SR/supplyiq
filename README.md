@@ -1,4 +1,9 @@
 # SupplyIQ — Supply Chain Intelligence
+
+## Live demo
+
+[Open live demo ↗](https://supplyiq-cqc9.onrender.com)
+
 A responsive, dependency-free analytics portfolio application by Madhukumar S R. Open `index.html` in a browser. No API keys, installation or paid server required. The built-in dataset is synthetic (18 months, 3 warehouses, 6 SKUs; 324 records).
 
 ## Features
